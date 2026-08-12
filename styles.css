@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  padding: 80px 20px 40px 20px;
+  box-sizing: border-box; 
+}
+
+nav {
+  height: 50px;
+  border: 0;
+  box-shadow: 0 4px 16px 10px rgba(0, 0, 0, 0.2);
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: white;
+
+  display: flex;
+  justify-content: flex-end;
+  padding: 15px 15px;
+  box-sizing: border-box;
+}
+
+.submit-button {
+  width: 150px;
+  height: 20px;
+  letter-spacing: 1px;
+}
+
+
+.screen {
+  white-space: pre-wrap; 
+  word-break: break-word; 
+}
+
+
+.inflow {
+  width: 100%;
+  min-height: 150px; 
+  resize: none;          
+  overflow: hidden;     
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 16px;
+
+	padding-bottom: 20px;
+
+border: none;
+  outline: none;
+}
+
+.hidden {
+  display: none;
+}
