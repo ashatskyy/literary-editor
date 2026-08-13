@@ -31,7 +31,21 @@
   </head>
 
   <body>
-    <nav class="nav">
+
+
+    <dialog id="auth-dialog">
+      <form id="auth-form" method="dialog">
+        <p style="margin-top: 0; font-family: Arial, sans-serif;">SECRET :</p>
+        
+        <input type="text" id="gist-input" placeholder="1" required style="display: block; margin-bottom: 10px; width: 100%; box-sizing: border-box; padding: 5px;" />
+        
+        <input type="password" id="token-input" placeholder="2" required style="display: block; margin-bottom: 15px; width: 100%; box-sizing: border-box; padding: 5px;" />
+        
+        <button type="submit" class="enter-button" style="width: 100%;">Go!</button>
+      </form>
+    </dialog>
+
+    <nav class="nav" >
       <div class="mode-indication">
         <p class="mode-entry">режим</p>
         <br />
@@ -44,9 +58,9 @@
       </button>
     </nav>
 
-   
+  
     <div id="editor" class="editor" contenteditable="false"></div>
 
     <script type="module" src="./app.js"></script>
   </body>
-	</html>
+</html>

@@ -1,6 +1,6 @@
 body {
   margin: 0;
-  padding: 75px 20px 175px 20px;
+  padding: 55px 20px 175px 20px;
   box-sizing: border-box;
   background-color: #f7f7f7;
 }
@@ -63,4 +63,25 @@ margin: 0 0 2px 0;
   line-height: 0;
   margin: 0;
   font-size: 25px;
+}
+
+dialog {
+  border: 1px solid transparent; 
+  background-color: #f7f7f7; 
+  padding: 20px; 
+  width: 250px; 
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2); 
+	outline: #000;
+}
+
+.enter-button{
+	font-family: Arial, Helvetica, sans-serif;
+	height: 30px;
+	background: #000;
+	color: white;
+	 border: 1px solid gray;
+}
+
+dialog input:focus {
+  border: none;
 }
