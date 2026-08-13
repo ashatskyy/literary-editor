@@ -14,16 +14,16 @@ const editor = document.getElementById("editor");
 const toggleBtn = document.getElementById("toggle-btn");
 const mode = document.getElementById("mode-h1");
 
-// Проверка наличия данных
+
 function checkCredentials() {
   if (!GIST_ID || !GITHUB_TOKEN) {
-    authDialog.showModal(); // Открываем окно с 2 полями
+    authDialog.showModal(); 
   } else {
     loadFromGist();
   }
 }
 
-// Обработка единственной кнопки "ОТПРАВИТЬ"
+
 authForm.addEventListener("submit", function () {
   GIST_ID = gistInput.value.trim();
   GITHUB_TOKEN = tokenInput.value.trim();
@@ -34,14 +34,14 @@ authForm.addEventListener("submit", function () {
   loadFromGist();
 });
 
-// Функция сброса при ошибках (401, 403, 404)
+
 function resetCredentials() {
   localStorage.removeItem("GIST_ID");
   localStorage.removeItem("GITHUB_TOKEN");
   GIST_ID = "";
   GITHUB_TOKEN = "";
   alert("Данные авторизации недействительны! Введите новые данные.");
-  authDialog.showModal(); // Снова показываем окно
+  authDialog.showModal(); 
 }
 
 async function loadFromGist() {
@@ -69,7 +69,7 @@ async function loadFromGist() {
   }
 }
 
-// Старт программы
+
 checkCredentials();
 
 toggleBtn.addEventListener("click", async function () {
