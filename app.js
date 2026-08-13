@@ -40,7 +40,7 @@ function resetCredentials() {
   localStorage.removeItem("GITHUB_TOKEN");
   GIST_ID = "";
   GITHUB_TOKEN = "";
-  alert("Данные авторизации недействительны! Введите новые данные.");
+  alert("The authorization data is invalid! Please enter new data!");
   authDialog.showModal(); 
 }
 
@@ -59,7 +59,7 @@ async function loadFromGist() {
         resetCredentials();
         return;
       }
-      throw new Error(`Ошибка сервера: ${res.status}`);
+      throw new Error(`Server error: ${res.status}`);
     }
     
     const data = await res.json();
@@ -101,7 +101,7 @@ toggleBtn.addEventListener("click", async function () {
           resetCredentials();
           return;
         }
-        throw new Error(`Ошибка сервера: ${res.status}`);
+        throw new Error(`Server error: ${res.status}`);
       }
 
       editor.contentEditable = "false";
