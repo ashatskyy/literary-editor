@@ -6,7 +6,26 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Document</title>
+    <title>Literary Editor</title>
+
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./fivecon/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./fivecon/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./fivecon/favicon-16x16.png"
+    />
+    <link rel="manifest" href="./fivecon/site.webmanifest" />
 
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -16,21 +35,18 @@
       <div class="mode-indication">
         <p class="mode-entry">режим</p>
         <br />
-
         <h1 class="mode" id="mode-h1">ЧТЕНИЕ</h1>
       </div>
 
-      <button type="submit" id="submit" form="myForm" class="submit-button">
+     
+      <button type="button" id="toggle-btn" class="submit-button">
         РЕДАКТ
       </button>
     </nav>
 
-    <div class="screen" id="screen"></div>
+   
+    <div id="editor" class="editor" contenteditable="false"></div>
 
-    <form id="myForm" class="form">
-      <textarea id="inflow" class="inflow hidden"></textarea>
-    </form>
-
-    <script src="./app.js"></script>
+    <script type="module" src="./app.js"></script>
   </body>
-</html>
+	</html>

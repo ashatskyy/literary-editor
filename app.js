@@ -1,43 +1,29 @@
 "use strict";
 
-const s = document.getElementById("screen");
-const inf = document.getElementById("inflow");
-const form = document.getElementById("myForm");
-const submitBtn = document.getElementById("submit");
+const editor = document.getElementById("editor");
+const toggleBtn = document.getElementById("toggle-btn");
 const mode = document.getElementById("mode-h1");
 
+toggleBtn.addEventListener("click", function () {
+  const isEditing = editor.isContentEditable;
 
-form.addEventListener("submit", function (event) {
-  event.preventDefault();
+  if (isEditing) {
+    editor.contentEditable = "false";
+    toggleBtn.textContent = "РЕДАКТ";
+    mode.textContent = "ЧТЕНИЕ";
+  } else {
 
-  const currentScroll = window.scrollY;
+    const currentScrollY = window.scrollY;
 
-	if (inf.value.trim() !== "") {
-		const formattedText = inf.value.replace(/\n/g, "<br>");
-
-		s.innerHTML = formattedText;
-	} else { 
-		s.innerHTML = '';
-	}
-
-  inf.classList.toggle("hidden");
-
-  s.classList.toggle("hidden");
-
-  submitBtn.textContent = inf.classList.contains("hidden") ? "РЕДАКТ" : "ОТПР";
-
-  mode.textContent = inf.classList.contains("hidden") ? "ЧТЕНИЕ" : "РЕДАКТ";
-
-  window.scrollTo(0, currentScroll);
-});
+    editor.contentEditable = "true";
+    
+  
+    editor.focus({ preventScroll: true }); 
 
 
-inf.addEventListener("input", function () {
-  const currentScroll = window.scrollY;
+    window.scrollTo(0, currentScrollY);
 
-  this.style.height = "auto";
-
-  this.style.height = this.scrollHeight + "px";
-
-  window.scrollTo(0, currentScroll);
+    toggleBtn.textContent = "ОТПР";
+    mode.textContent = "РЕДАКТ";
+  }
 });
