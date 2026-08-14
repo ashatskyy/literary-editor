@@ -33,7 +33,7 @@
   <body>
 
 
-    <dialog id="auth-dialog">
+    <!-- <dialog id="auth-dialog">
       <form id="auth-form" method="dialog">
         <p style="margin-top: 0; font-family: Arial, sans-serif;">SECRET :</p>
         
@@ -43,7 +43,21 @@
         
         <button type="submit" class="enter-button" style="width: 100%;">Go!</button>
       </form>
-    </dialog>
+    </dialog> -->
+
+<div id="auth-dialog" class="modal-overlay hidden">
+      <div class="modal-box">
+        <form id="auth-form">
+          <p class="modal-title">SECRETS :</p>
+          
+          <input type="text" id="gist-input" placeholder="1" required />
+          <input type="password" id="token-input" placeholder="2" required />
+          
+          <button type="submit" class="submit-button auth-btn">Go!</button>
+        </form>
+      </div>
+    </div>
+
 
     <nav class="nav" >
       <div class="mode-indication">
