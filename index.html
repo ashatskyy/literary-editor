@@ -1,9 +1,8 @@
-<!doctype html>
 
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Literary Editor</title>
@@ -31,48 +30,31 @@
   </head>
 
   <body>
-
-
-    <!-- <dialog id="auth-dialog">
-      <form id="auth-form" method="dialog">
-        <p style="margin-top: 0; font-family: Arial, sans-serif;">SECRET :</p>
-        
-        <input type="text" id="gist-input" placeholder="1" required style="display: block; margin-bottom: 10px; width: 100%; box-sizing: border-box; padding: 5px;" />
-        
-        <input type="password" id="token-input" placeholder="2" required style="display: block; margin-bottom: 15px; width: 100%; box-sizing: border-box; padding: 5px;" />
-        
-        <button type="submit" class="enter-button" style="width: 100%;">Go!</button>
-      </form>
-    </dialog> -->
-
-<div id="auth-dialog" class="modal-overlay hidden">
+    <div id="auth-dialog" class="modal-overlay hidden">
       <div class="modal-box">
         <form id="auth-form">
-          <p class="modal-title">SECRETS :</p>
-          
+          <p class="modal-title">Secrets :</p>
+
           <input type="text" id="gist-input" placeholder="1" required />
           <input type="password" id="token-input" placeholder="2" required />
-          
+
           <button type="submit" class="submit-button auth-btn">Go!</button>
         </form>
       </div>
     </div>
 
-
-    <nav class="nav" >
+    <nav class="nav">
       <div class="mode-indication">
         <p class="mode-entry">режим</p>
         <br />
         <h1 class="mode" id="mode-h1">ЧТЕНИЕ</h1>
       </div>
 
-     
       <button type="button" id="toggle-btn" class="submit-button">
         РЕДАКТ
       </button>
     </nav>
 
-  
     <div id="editor" class="editor" contenteditable="false"></div>
 
     <script type="module" src="./app.js"></script>
